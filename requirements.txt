@@ -1,0 +1,16 @@
+langchain>=0.2.11
+langchain-classic>=1.0.0   # AgentExecutor / create_tool_calling_agent live here in langchain 1.0+
+langchain-community>=0.2.10
+SQLAlchemy>=2.0.30
+python-dotenv>=1.0.1
+
+# Timezone data for zoneinfo (Asia/Kolkata / IST) on hosts without system tz db.
+tzdata>=2024.1
+
+# Pick the LLM backend(s) you need:
+langchain-openai>=0.1.17        # for CHRONOBOT_PROVIDER=openai (default)
+langchain-google-genai>=4.0.0   # for CHRONOBOT_PROVIDER=gemini (Google AI Studio key)
+
+# Web server (for hosting on Render, etc.)
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
